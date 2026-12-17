@@ -1,7 +1,7 @@
 # CivicLens — Agent Runbook
 
 WarriorHacks 2.0 project. Next.js 14 frontend (static export) + Express 4 API + Postgres.
-Deadline: Oct 14, 2026 10:15am IST. Not submitted yet — video + track form pending (Pintu records).
+Deadline: Oct 14, 2026 10:15am IST. Not submitted yet — video + track form pending (the maintainer records).
 
 ## Live endpoints
 - Frontend: https://civiclens-jet.vercel.app/ (Vercel project `civiclens`, root dir `client`)
